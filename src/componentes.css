@@ -450,3 +450,184 @@
     .btn-circulo { width: 35px; height: 35px; }
     .tarjeta-login-magica { padding: 30px 20px; }
 }
+
+/* =======================================================
+   EDUSYNC-STYLE MODULAR SAAS DASHBOARD (SIGAE v1.3)
+========================================================== */
+.edusync-container {
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.edusync-hero-section {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(240, 249, 255, 0.95) 50%, rgba(224, 242, 254, 0.92) 100%);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 28px;
+    border: 1.5px solid rgba(0, 188, 212, 0.28);
+    box-shadow: 0 16px 40px -12px rgba(0, 114, 206, 0.12), 0 0 30px rgba(0, 188, 212, 0.08);
+    padding: 2.2rem 2.4rem;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 1.75rem;
+}
+
+.edusync-tag-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 14px;
+    border-radius: 50px;
+    background: rgba(2, 136, 209, 0.08);
+    border: 1px solid rgba(2, 136, 209, 0.25);
+    color: #0288d1;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+.edusync-hero-title {
+    font-size: clamp(1.75rem, 3.8vw, 2.6rem);
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+    color: #0f172a;
+    margin: 0.75rem 0 0.5rem 0;
+}
+
+.edusync-hero-title-gradient {
+    background: linear-gradient(90deg, #0288d1 0%, #00bcd4 50%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.edusync-hero-subtitle {
+    font-size: clamp(0.88rem, 1.6vw, 1.05rem);
+    color: #475569;
+    font-weight: 500;
+    line-height: 1.5;
+    max-width: 600px;
+    margin-bottom: 1.25rem;
+}
+
+.edusync-floating-badge {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 8px 12px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12), 0 0 12px rgba(0, 188, 212, 0.25);
+    border: 1.5px solid rgba(0, 188, 212, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 0.76rem;
+    color: #0f172a;
+    animation: edusyncFloat 4s ease-in-out infinite alternate;
+    z-index: 2;
+}
+
+@keyframes edusyncFloat {
+    0% { transform: translateY(0px) rotate(0deg); }
+    100% { transform: translateY(-8px) rotate(1deg); }
+}
+
+.edusync-main-card {
+    background: #ffffff;
+    border-radius: 28px;
+    border: 1.5px solid rgba(226, 232, 240, 0.95);
+    box-shadow: 0 20px 48px -12px rgba(0, 114, 206, 0.08), 0 0 1px rgba(0, 0, 0, 0.04);
+    padding: 1.75rem 2rem;
+    margin-bottom: 2rem;
+}
+
+.edusync-stats-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 1.25rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #f1f5f9;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.edusync-stat-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 50px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.edusync-module-card {
+    background: #ffffff;
+    border-radius: 20px;
+    border: 1.5px solid #edf2f7;
+    padding: 1.25rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.edusync-module-card:hover {
+    transform: translateY(-4px);
+    border-color: #38bdf8;
+    box-shadow: 0 12px 28px rgba(2, 136, 209, 0.12);
+}
+
+.edusync-icon-tile {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.edusync-item-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 10px;
+    border-radius: 10px;
+    font-size: 0.81rem;
+    font-weight: 600;
+    color: #475569;
+    text-decoration: none;
+    transition: all 0.18s ease;
+    cursor: pointer;
+}
+
+.edusync-item-link:hover {
+    background: rgba(2, 136, 209, 0.06);
+    color: #0284c7;
+    transform: translateX(3px);
+}
+
+.edusync-standout-strip {
+    background: #f8fafc;
+    border-radius: 18px;
+    border: 1px solid #e2e8f0;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
