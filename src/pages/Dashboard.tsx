@@ -29,6 +29,7 @@ import { CarruselGestionDiaria } from '../components/CarruselGestionDiaria';
 import { EstadisticasNivelesEducativos } from '../components/EstadisticasNivelesEducativos';
 import { obtenerSesionesUsuario } from '../utils/activeSessionsHelper';
 import '../portal_sap.css';
+import '../frosted_ui.css';
 
 const RUTAS_FALLBACK_SB = [
   { id: 'c612ebbb-8725-4ee0-b5f1-a773c86c1679', escuela_codigo: 'sb', nombre: 'Ruta 1 - Campo Rojo', paradas_json: ['p-sb-1', 'p-sb-2', 'p-sb-3'], unidad_modelo: 'Unidad 02 • Ford Interceptor', chofer_nombre: 'Carlos Mendoza' },
@@ -1330,621 +1331,434 @@ export const Dashboard = () => {
         )}
       </div>
 
-      {/* ── 2. SECCIÓN PRINCIPAL EDUSYNC MODULAR SAAS DASHBOARD (SIGAE v1.3) ── */}
-      <div className="edusync-container animate__animated animate__fadeIn">
+      {/* ── 2. SECCIÓN FROSTED GLASS UI EXACTA (LITERAL DRIBBBLE / FIGMA) ── */}
+      <div className="vista-frosted-ambient mb-4 animate__animated animate__fadeIn">
+        <div className="container-fluid px-2 px-md-3">
 
-        {/* 2.1 HERO BANNER DE BIENVENIDA CON ILUSTRACIÓN 3D */}
-        <div className="edusync-hero-section mb-4">
-          <div className="row align-items-center g-4">
-            
-            {/* Lado Izquierdo: Mensajes e Identidad Corporativa */}
-            <div className="col-12 col-lg-7">
-              <div className="edusync-tag-badge mb-2">
-                <i className="bi bi-stars text-primary"></i>
-                <span>SISTEMA INTEGRAL DE GESTIÓN Y ADMINISTRACIÓN ESCOLAR</span>
-              </div>
-
-              <h1 className="edusync-hero-title">
-                Gestión Escolar Simplificada, <br />
-                <span className="edusync-hero-title-gradient">Educación Potenciada</span>
-              </h1>
-
-              <p className="edusync-hero-subtitle">
-                Plataforma integral todo-en-uno para administrar estudiantes, docentes, transporte y operaciones escolares sin esfuerzo en los planteles de PDVSA.
-              </p>
-
-              {/* Acciones Rápidas del Banner */}
-              <div className="d-flex align-items-center gap-3 flex-wrap">
-                <button
-                  type="button"
-                  onClick={() => navigate('/categoria/Gestión%20Estudiantil/Actualización%20de%20Datos')}
-                  className="btn rounded-pill px-4 py-2.5 fw-bold text-white d-inline-flex align-items-center gap-2 shadow hover-efecto"
-                  style={{
-                    background: 'linear-gradient(135deg, #0288d1 0%, #00bcd4 100%)',
-                    border: 'none',
-                    fontSize: '0.88rem'
-                  }}
-                >
-                  <i className="bi bi-people-fill"></i>
-                  <span>Censo y Expedientes</span>
-                  <i className="bi bi-arrow-right-short fs-5"></i>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => navigate('/categoria/Gestión%20Diaria/Reporte%20de%20Gestión%20Diaria')}
-                  className="btn btn-outline-secondary rounded-pill px-4 py-2.5 fw-bold bg-white d-inline-flex align-items-center gap-2 shadow-xs hover-efecto"
-                  style={{
-                    borderColor: 'rgba(0, 188, 212, 0.4)',
-                    color: '#0288d1',
-                    fontSize: '0.88rem'
-                  }}
-                >
-                  <i className="bi bi-clipboard2-check-fill text-info"></i>
-                  <span>Reporte Diario Oficial</span>
-                </button>
-              </div>
-            </div>
-
-            {/* Lado Derecho: Ilustración 3D con Badges Flotantes */}
-            <div className="col-12 col-lg-5 position-relative d-flex justify-content-center">
+          {/* ── 2.1 TARJETA HERO GRANDE SUPERIOR (KEEP GOING / 3,680 STEPS / 4.29 KM) ── */}
+          <div className="frosted-glass-card frosted-hero-card mb-4 shadow">
+            <div className="row g-4 align-items-center position-relative z-1">
               
-              {/* Fondo Circular de Luz Ambiental */}
-              <div
-                style={{
-                  position: 'absolute',
-                  width: '280px',
-                  height: '280px',
-                  borderRadius: '50%',
-                  background: 'radial-gradient(circle, rgba(0, 188, 212, 0.25) 0%, rgba(2, 136, 209, 0.12) 60%, transparent 80%)',
-                  filter: 'blur(24px)',
-                  zIndex: 0
-                }}
-              />
+              {/* Lado Izquierdo: Píldora Keep Going + Gran Medidor Circular */}
+              <div className="col-12 col-lg-5 d-flex flex-column align-items-center justify-content-center border-end-lg pe-lg-4">
+                
+                {/* Píldora Superior: Keep Going */}
+                <div className="d-flex w-100 justify-content-start mb-2">
+                  <div className="frosted-status-pill frosted-status-pill-green shadow-xs">
+                    <span style={{ fontSize: '1rem' }}>👟</span>
+                    <span className="fw-bold">Keep Going</span>
+                    <i className="bi bi-arrow-up-right fw-bold" style={{ fontSize: '0.75rem' }}></i>
+                  </div>
+                </div>
 
-              {/* Badge Flotante 1: Birrete 3D (Superior Izquierda) */}
-              <div
-                className="edusync-floating-badge"
-                style={{ top: '8px', left: '10px', animationDelay: '0s' }}
-              >
-                <span className="badge rounded-circle p-1.5 bg-primary bg-opacity-10 text-primary">
-                  <i className="bi bi-mortarboard-fill fs-6"></i>
-                </span>
-                <span>Control Escolar</span>
+                {/* Donut Gauge Circular */}
+                <div className="position-relative d-flex align-items-center justify-content-center my-3" style={{ width: '220px', height: '220px' }}>
+                  <svg width="220" height="220" viewBox="0 0 220 220" style={{ transform: 'rotate(-90deg)' }}>
+                    <defs>
+                      <linearGradient id="heroGaugeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stopColor="#84cc16" />
+                        <stop offset="50%" stopColor="#22c55e" />
+                        <stop offset="100%" stopColor="#10b981" />
+                      </linearGradient>
+                    </defs>
+                    
+                    {/* Track Background */}
+                    <circle
+                      cx="110"
+                      cy="110"
+                      r="82"
+                      fill="none"
+                      stroke="rgba(16, 185, 129, 0.12)"
+                      strokeWidth="18"
+                    />
+
+                    {/* Progress Arc (72%) */}
+                    <circle
+                      cx="110"
+                      cy="110"
+                      r="82"
+                      fill="none"
+                      stroke="url(#heroGaugeGrad)"
+                      strokeWidth="18"
+                      strokeDasharray="515.22"
+                      strokeDashoffset="144.26"
+                      strokeLinecap="round"
+                    />
+                  </svg>
+
+                  {/* Contenido Central del Donut */}
+                  <div className="position-absolute text-center d-flex flex-column align-items-center justify-content-center">
+                    <div className="d-flex align-items-center justify-content-center mb-1" style={{ color: '#22c55e', fontSize: '1.4rem' }}>
+                      <span style={{ transform: 'rotate(-15deg)', display: 'inline-block' }}>👣</span>
+                    </div>
+                    <div className="frosted-big-number text-dark fw-black mb-0" style={{ fontSize: '2.5rem', lineHeight: '1' }}>
+                      3,680
+                    </div>
+                    <div className="text-secondary fw-semibold small mb-1" style={{ fontSize: '0.85rem' }}>
+                      steps
+                    </div>
+                    <div 
+                      className="badge rounded-pill fw-bold px-2.5 py-0.5 d-inline-flex align-items-center gap-1 shadow-2xs" 
+                      style={{ backgroundColor: '#ecfdf5', color: '#059669', fontSize: '0.74rem' }}
+                    >
+                      <span style={{ fontSize: '0.65rem' }}>◐</span>
+                      <span>72%</span>
+                    </div>
+                  </div>
+                </div>
+
               </div>
 
-              {/* Badge Flotante 2: Comunidad (Superior Derecha) */}
-              <div
-                className="edusync-floating-badge"
-                style={{ top: '16px', right: '12px', animationDelay: '1.2s' }}
-              >
-                <span className="badge rounded-circle p-1.5 bg-info bg-opacity-10 text-info">
-                  <i className="bi bi-people-fill fs-6"></i>
-                </span>
-                <span>Comunidad PDVSA</span>
-              </div>
+              {/* Lado Derecho: 4.29 km + Selector de Mes + Gráfico de Barras Cápsula */}
+              <div className="col-12 col-lg-7 ps-lg-4">
+                
+                {/* Fila Superior: Distancia y Selector de Mes */}
+                <div className="d-flex align-items-center justify-content-between mb-3">
+                  <div className="d-flex align-items-center gap-2.5">
+                    <div 
+                      className="rounded-circle d-flex align-items-center justify-content-center shadow-xs"
+                      style={{ width: '40px', height: '40px', backgroundColor: '#ecfdf5', color: '#10b981', fontSize: '1.2rem' }}
+                    >
+                      <i className="bi bi-geo-alt-fill"></i>
+                    </div>
+                    <div>
+                      <div className="fw-black text-dark" style={{ fontSize: '1.75rem', lineHeight: '1' }}>
+                        4.29
+                      </div>
+                      <div className="text-muted fw-semibold extra-small" style={{ fontSize: '0.78rem' }}>
+                        km
+                      </div>
+                    </div>
+                  </div>
 
-              {/* Badge Flotante 3: Calendario (Medio Derecha) */}
-              <div
-                className="edusync-floating-badge"
-                style={{ bottom: '40px', right: '10px', animationDelay: '2s' }}
-              >
-                <span className="badge rounded-circle p-1.5 bg-success bg-opacity-10 text-success">
-                  <i className="bi bi-calendar-check-fill fs-6"></i>
-                </span>
-                <span>Asistencia 98.6%</span>
-              </div>
+                  {/* Dropdown de Mes */}
+                  <div 
+                    className="btn btn-sm bg-white border rounded-pill px-3 py-1.5 fw-semibold text-secondary d-flex align-items-center gap-2 shadow-xs cursor-pointer"
+                    style={{ fontSize: '0.82rem', borderColor: '#e2e8f0' }}
+                  >
+                    <i className="bi bi-calendar4-event text-secondary"></i>
+                    <span>November</span>
+                    <i className="bi bi-chevron-down extra-small" style={{ fontSize: '0.65rem' }}></i>
+                  </div>
+                </div>
 
-              {/* Badge Flotante 4: Ciberseguridad (Inferior Izquierda) */}
-              <div
-                className="edusync-floating-badge"
-                style={{ bottom: '20px', left: '15px', animationDelay: '0.8s' }}
-              >
-                <span className="badge rounded-circle p-1.5 bg-dark bg-opacity-10 text-dark">
-                  <i className="bi bi-shield-lock-fill fs-6"></i>
-                </span>
-                <span>SHA-256 Activo</span>
-              </div>
+                {/* Gráfico de Barras Cápsula con Tooltip Flotante 3,680 */}
+                <div className="position-relative pt-4">
+                  <svg viewBox="0 0 450 145" className="w-100" style={{ maxHeight: '165px', overflow: 'visible' }}>
+                    <defs>
+                      <linearGradient id="activeBarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stopColor="#22c55e" />
+                        <stop offset="100%" stopColor="#10b981" />
+                      </linearGradient>
+                    </defs>
 
-              {/* Imagen Central 3D */}
-              <div className="position-relative z-1 text-center" style={{ maxHeight: '300px' }}>
-                <img
-                  src="/assets/img/personajes/zoe_documentos.png"
-                  alt="Administradora SIGAE 3D"
-                  className="img-fluid"
-                  style={{
-                    maxHeight: '290px',
-                    objectFit: 'contain',
-                    filter: 'drop-shadow(0 14px 28px rgba(0, 114, 206, 0.22))'
-                  }}
-                  onError={(e) => {
-                    (e.target as HTMLImageElement).src = '/assets/img/sigae.png';
-                  }}
-                />
+                    {/* Barras Cápsula Suaves (Días 12 al 20) */}
+                    <rect x="15" y="65" width="24" height="45" rx="12" fill="rgba(16, 185, 129, 0.22)" />
+                    <rect x="65" y="45" width="24" height="65" rx="12" fill="rgba(16, 185, 129, 0.22)" />
+                    <rect x="115" y="55" width="24" height="55" rx="12" fill="rgba(16, 185, 129, 0.22)" />
+                    <rect x="165" y="35" width="24" height="75" rx="12" fill="rgba(16, 185, 129, 0.22)" />
+
+                    {/* Barra 16: Activa Resaltada */}
+                    <rect x="215" y="10" width="24" height="100" rx="12" fill="url(#activeBarGrad)" filter="drop-shadow(0 8px 14px rgba(16, 185, 129, 0.35))" />
+                    <circle cx="227" cy="10" r="4" fill="#15803d" />
+
+                    {/* Tooltip Verde Flotante: 3,680 */}
+                    <g transform="translate(201, -22)">
+                      <rect width="52" height="24" rx="12" fill="#15803d" />
+                      <text x="26" y="16" fill="#ffffff" fontSize="11" fontWeight="bold" textAnchor="middle">3,680</text>
+                    </g>
+
+                    <rect x="265" y="50" width="24" height="60" rx="12" fill="rgba(16, 185, 129, 0.22)" />
+                    <rect x="315" y="35" width="24" height="75" rx="12" fill="rgba(16, 185, 129, 0.22)" />
+                    <rect x="365" y="40" width="24" height="70" rx="12" fill="rgba(16, 185, 129, 0.22)" />
+                    <rect x="415" y="55" width="24" height="55" rx="12" fill="rgba(16, 185, 129, 0.22)" />
+
+                    {/* Etiquetas de Días Numéricos */}
+                    <text x="27" y="132" fill="#64748b" fontSize="12" fontWeight="600" textAnchor="middle">12</text>
+                    <text x="77" y="132" fill="#64748b" fontSize="12" fontWeight="600" textAnchor="middle">13</text>
+                    <text x="127" y="132" fill="#64748b" fontSize="12" fontWeight="600" textAnchor="middle">14</text>
+                    <text x="177" y="132" fill="#64748b" fontSize="12" fontWeight="600" textAnchor="middle">15</text>
+                    <text x="227" y="132" fill="#0f172a" fontSize="13" fontWeight="bold" textAnchor="middle">16</text>
+                    <text x="277" y="132" fill="#64748b" fontSize="12" fontWeight="600" textAnchor="middle">17</text>
+                    <text x="327" y="132" fill="#64748b" fontSize="12" fontWeight="600" textAnchor="middle">18</text>
+                    <text x="377" y="132" fill="#64748b" fontSize="12" fontWeight="600" textAnchor="middle">19</text>
+                    <text x="427" y="132" fill="#64748b" fontSize="12" fontWeight="600" textAnchor="middle">20</text>
+                  </svg>
+                </div>
+
               </div>
 
             </div>
 
+            {/* Onda Acuarela en la base de la tarjeta */}
+            <svg className="frosted-wave-bg" viewBox="0 0 800 60" preserveAspectRatio="none">
+              <path d="M0,35 C200,60 400,10 800,45 L800,60 L0,60 Z" fill="rgba(16, 185, 129, 0.08)" />
+            </svg>
           </div>
-        </div>
 
-        {/* 2.2 TARJETA BLANCA PRINCIPAL: DIRECTORIO MODULAR (4x2 = 8 MÓDULOS) */}
-        <div className="edusync-main-card">
-          
-          {/* Barra de Estadísticas y Módulos Superiores */}
-          <div className="edusync-stats-bar">
-            <div className="d-flex align-items-center gap-2">
-              <span
-                className="badge px-3 py-2 rounded-pill fw-bold"
-                style={{ backgroundColor: '#e0f2fe', color: '#0284c7', fontSize: '0.78rem', letterSpacing: '0.5px' }}
-              >
-                30+ MÓDULOS INCLUIDOS
-              </span>
-            </div>
-
-            <div className="d-flex align-items-center gap-2 flex-wrap">
-              <div className="edusync-stat-pill">
-                <i className="bi bi-grid-3x3-gap-fill text-primary"></i>
-                <span>30+ Módulos</span>
-              </div>
-              <div className="edusync-stat-pill">
-                <i className="bi bi-person-badge-fill text-info"></i>
-                <span>6 Roles de Acceso</span>
-              </div>
-              <div className="edusync-stat-pill">
-                <i className="bi bi-building-fill text-success"></i>
-                <span>2 Planteles PDVSA</span>
-              </div>
-              <div className="edusync-stat-pill">
-                <i className="bi bi-cloud-arrow-down-fill text-purple" style={{ color: '#8b5cf6' }}></i>
-                <span>100% PWA Offline</span>
-              </div>
-            </div>
-          </div>
-
-          {/* Cuadrícula de 8 Módulos Clave (4 Columnas x 2 Filas) */}
-          <div className="row g-3">
+          {/* ── 2.2 CUADRÍCULA 2x2 DE TARJETAS FROSTED GLASS ── */}
+          <div className="row g-4">
             
-            {/* 1. Students & Admissions (Estudiantes y Admisión) */}
-            <div className="col-12 col-md-6 col-xl-3">
-              <div className="edusync-module-card">
-                <div className="d-flex align-items-center gap-2.5 mb-3 pb-2 border-bottom">
-                  <div className="edusync-icon-tile" style={{ background: '#e0f2fe', color: '#0284c7' }}>
-                    <i className="bi bi-mortarboard-fill"></i>
+            {/* Tarjeta 1: Calories (Naranja) */}
+            <div className="col-12 col-md-6">
+              <div 
+                className="frosted-glass-card frosted-metric-card cursor-pointer"
+                onClick={() => navigate('/categoria/Gestión%20Estudiantil/Solicitud%20de%20Cupos')}
+              >
+                <div className="position-relative z-1">
+                  
+                  {/* Encabezado: Icono + Título + Badge Active */}
+                  <div className="d-flex align-items-center justify-content-between mb-3">
+                    <div className="d-flex align-items-center gap-2.5">
+                      <div className="frosted-icon-circle" style={{ backgroundColor: '#fff7ed', color: '#ea580c' }}>
+                        <span>🔥</span>
+                      </div>
+                      <span className="fw-bold text-dark" style={{ fontSize: '1.05rem' }}>Calories</span>
+                    </div>
+
+                    <div className="frosted-status-pill frosted-status-pill-orange">
+                      <i className="bi bi-graph-up-arrow"></i>
+                      <span>Active</span>
+                    </div>
                   </div>
-                  <div>
-                    <h5 className="fw-bolder mb-0 text-dark" style={{ fontSize: '0.98rem' }}>Estudiantes y Admisión</h5>
-                    <span className="extra-small text-muted" style={{ fontSize: '0.7rem' }}>Expedientes y Censo</span>
+
+                  {/* Fila Central: Gran Número + Mini Gauge Naranja */}
+                  <div className="d-flex align-items-center justify-content-between mt-2">
+                    <div>
+                      <div className="frosted-big-number">5,839</div>
+                      <div className="frosted-unit-text">kcal</div>
+                    </div>
+
+                    {/* Mini Gauge Circular Naranja */}
+                    <div className="position-relative d-flex align-items-center justify-content-center" style={{ width: '84px', height: '84px' }}>
+                      <svg width="84" height="84" viewBox="0 0 84 84" style={{ transform: 'rotate(-90deg)' }}>
+                        <defs>
+                          <linearGradient id="orangeRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stopColor="#fdba74" />
+                            <stop offset="100%" stopColor="#f97316" />
+                          </linearGradient>
+                        </defs>
+                        <circle cx="42" cy="42" r="32" fill="none" stroke="rgba(249, 115, 22, 0.14)" strokeWidth="8" />
+                        <circle 
+                          cx="42" 
+                          cy="42" 
+                          r="32" 
+                          fill="none" 
+                          stroke="url(#orangeRingGrad)" 
+                          strokeWidth="8" 
+                          strokeDasharray="201.06" 
+                          strokeDashoffset="65" 
+                          strokeLinecap="round" 
+                        />
+                      </svg>
+                      <div className="position-absolute" style={{ fontSize: '1.25rem', color: '#ea580c' }}>
+                        🔥
+                      </div>
+                    </div>
                   </div>
+
                 </div>
 
-                <div className="d-flex flex-column gap-1 flex-grow-1">
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Estudiantil/Actualización%20de%20Datos')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-person-lines-fill text-primary"></i>
-                    <span>Expediente y Censo</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Estudiantil/Solicitud%20de%20Cupos')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-inbox-fill text-info"></i>
-                    <span>Admisión y Solicitudes</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Estudiantil/Vincular%20Estudiante')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-people text-success"></i>
-                    <span>Vinculación Familiar</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Servicios%20y%20Bienestar/Generador%20de%20Carnets')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-person-badge text-warning"></i>
-                    <span>Carnetización con QR</span>
-                  </div>
-                </div>
+                {/* Onda Naranja Suave en la base */}
+                <svg className="frosted-wave-bg" viewBox="0 0 400 60" preserveAspectRatio="none">
+                  <path d="M0,35 C120,55 280,15 400,40 L400,60 L0,60 Z" fill="rgba(249, 115, 22, 0.08)" />
+                </svg>
               </div>
             </div>
 
-            {/* 2. Teaching & Academics (Gestión Académica) */}
-            <div className="col-12 col-md-6 col-xl-3">
-              <div className="edusync-module-card">
-                <div className="d-flex align-items-center gap-2.5 mb-3 pb-2 border-bottom">
-                  <div className="edusync-icon-tile" style={{ background: '#cffafe', color: '#0891b2' }}>
-                    <i className="bi bi-book-half"></i>
+            {/* Tarjeta 2: Water (Cian / Azul) */}
+            <div className="col-12 col-md-6">
+              <div 
+                className="frosted-glass-card frosted-metric-card cursor-pointer"
+                onClick={() => navigate('/categoria/Gestión%20Diaria/Reporte%20de%20Gestión%20Diaria')}
+              >
+                <div className="position-relative z-1">
+                  
+                  {/* Encabezado: Icono + Título + Badge Good */}
+                  <div className="d-flex align-items-center justify-content-between mb-3">
+                    <div className="d-flex align-items-center gap-2.5">
+                      <div className="frosted-icon-circle" style={{ backgroundColor: '#f0fdfa', color: '#0284c7' }}>
+                        <span>💧</span>
+                      </div>
+                      <span className="fw-bold text-dark" style={{ fontSize: '1.05rem' }}>Water</span>
+                    </div>
+
+                    <div className="frosted-status-pill frosted-status-pill-cyan">
+                      <i className="bi bi-droplet-fill"></i>
+                      <span>Good</span>
+                    </div>
                   </div>
-                  <div>
-                    <h5 className="fw-bolder mb-0 text-dark" style={{ fontSize: '0.98rem' }}>Gestión Académica</h5>
-                    <span className="extra-small text-muted" style={{ fontSize: '0.7rem' }}>Salones y Currículo</span>
+
+                  {/* Fila Central: Gran Número + Mini Gauge Cian */}
+                  <div className="d-flex align-items-center justify-content-between mt-2">
+                    <div>
+                      <div className="frosted-big-number">1,200</div>
+                      <div className="frosted-unit-text">ml</div>
+                    </div>
+
+                    {/* Mini Gauge Circular Cian */}
+                    <div className="position-relative d-flex align-items-center justify-content-center" style={{ width: '84px', height: '84px' }}>
+                      <svg width="84" height="84" viewBox="0 0 84 84" style={{ transform: 'rotate(-90deg)' }}>
+                        <defs>
+                          <linearGradient id="cyanRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stopColor="#38bdf8" />
+                            <stop offset="100%" stopColor="#0284c7" />
+                          </linearGradient>
+                        </defs>
+                        <circle cx="42" cy="42" r="32" fill="none" stroke="rgba(2, 132, 199, 0.14)" strokeWidth="8" />
+                        <circle 
+                          cx="42" 
+                          cy="42" 
+                          r="32" 
+                          fill="none" 
+                          stroke="url(#cyanRingGrad)" 
+                          strokeWidth="8" 
+                          strokeDasharray="201.06" 
+                          strokeDashoffset="45" 
+                          strokeLinecap="round" 
+                        />
+                      </svg>
+                      <div className="position-absolute" style={{ fontSize: '1.25rem', color: '#0284c7' }}>
+                        💧
+                      </div>
+                    </div>
                   </div>
+
                 </div>
 
-                <div className="d-flex flex-column gap-1 flex-grow-1">
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Académica/Grados%20y%20Salones')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-building text-info"></i>
-                    <span>Grados y Salones</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Académica/Calendario%20Escolar')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-calendar-event text-primary"></i>
-                    <span>Calendario y Lapsos</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Académica/Grados%20y%20Salones')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-journal-text text-success"></i>
-                    <span>Planificación Docente</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Académica/Grados%20y%20Salones')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-laptop text-dark"></i>
-                    <span>Aulas Virtuales (LMS)</span>
-                  </div>
-                </div>
+                {/* Onda Cian Suave en la base */}
+                <svg className="frosted-wave-bg" viewBox="0 0 400 60" preserveAspectRatio="none">
+                  <path d="M0,25 C140,50 260,20 400,35 L400,60 L0,60 Z" fill="rgba(2, 132, 199, 0.08)" />
+                </svg>
               </div>
             </div>
 
-            {/* 3. Exams & Assessment (Evaluaciones y Constancias) */}
-            <div className="col-12 col-md-6 col-xl-3">
-              <div className="edusync-module-card">
-                <div className="d-flex align-items-center gap-2.5 mb-3 pb-2 border-bottom">
-                  <div className="edusync-icon-tile" style={{ background: '#eff6ff', color: '#2563eb' }}>
-                    <i className="bi bi-clipboard-data-fill"></i>
+            {/* Tarjeta 3: Sleep (Púrpura / Lavanda) */}
+            <div className="col-12 col-md-6">
+              <div 
+                className="frosted-glass-card frosted-metric-card cursor-pointer"
+                onClick={() => navigate('/categoria/Servicios%20y%20Bienestar/Transporte%20Escolar')}
+              >
+                <div className="position-relative z-1">
+                  
+                  {/* Encabezado: Icono + Título + Badge Rested */}
+                  <div className="d-flex align-items-center justify-content-between mb-3">
+                    <div className="d-flex align-items-center gap-2.5">
+                      <div className="frosted-icon-circle" style={{ backgroundColor: '#faf5ff', color: '#8b5cf6' }}>
+                        <span>🌙</span>
+                      </div>
+                      <span className="fw-bold text-dark" style={{ fontSize: '1.05rem' }}>Sleep</span>
+                    </div>
+
+                    <div className="frosted-status-pill frosted-status-pill-purple">
+                      <i className="bi bi-moon-stars-fill"></i>
+                      <span>Rested</span>
+                    </div>
                   </div>
-                  <div>
-                    <h5 className="fw-bolder mb-0 text-dark" style={{ fontSize: '0.98rem' }}>Evaluaciones y Notas</h5>
-                    <span className="extra-small text-muted" style={{ fontSize: '0.7rem' }}>Calificaciones y Docs</span>
+
+                  {/* Fila Central: Gran Número + Mini Barras Pastel */}
+                  <div className="d-flex align-items-center justify-content-between mt-2">
+                    <div>
+                      <div className="frosted-big-number">7.30</div>
+                      <div className="frosted-unit-text">hrs</div>
+                    </div>
+
+                    {/* Mini Barras Cápsula Lavanda y Ámbar */}
+                    <div style={{ width: '130px', height: '65px' }}>
+                      <svg viewBox="0 0 130 65" className="w-100 h-100">
+                        <rect x="5" y="32" width="10" height="30" rx="5" fill="#e9d5ff" />
+                        <rect x="22" y="20" width="10" height="42" rx="5" fill="#e9d5ff" />
+                        <rect x="39" y="10" width="10" height="52" rx="5" fill="#c084fc" />
+                        <rect x="56" y="5" width="10" height="57" rx="5" fill="#f59e0b" />
+                        <rect x="73" y="2" width="10" height="60" rx="5" fill="#f59e0b" />
+                        <rect x="90" y="25" width="10" height="37" rx="5" fill="#e9d5ff" />
+                        <rect x="107" y="18" width="10" height="44" rx="5" fill="#c084fc" />
+                      </svg>
+                    </div>
                   </div>
+
                 </div>
 
-                <div className="d-flex flex-column gap-1 flex-grow-1">
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Estudiantil/Editor%20de%20Constancias')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-file-earmark-text-fill text-primary"></i>
-                    <span>Editor de Constancias</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Estudiantil/Validar%20Constancia')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-qr-code-scan text-success"></i>
-                    <span>Validador Público QR</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Estudiantil/Actualización%20de%20Datos')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-award-fill text-warning"></i>
-                    <span>Boletines y Calificaciones</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Inteligencia%20Artificial/Cerebro%20SIGMA')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-cpu-fill text-purple" style={{ color: '#8b5cf6' }}></i>
-                    <span>Evaluación Asistida IA</span>
-                  </div>
-                </div>
+                {/* Onda Púrpura Suave en la base */}
+                <svg className="frosted-wave-bg" viewBox="0 0 400 60" preserveAspectRatio="none">
+                  <path d="M0,40 C150,20 280,55 400,30 L400,60 L0,60 Z" fill="rgba(139, 92, 246, 0.08)" />
+                </svg>
               </div>
             </div>
 
-            {/* 4. Attendance & Schedule (Asistencia y Horarios) */}
-            <div className="col-12 col-md-6 col-xl-3">
-              <div className="edusync-module-card">
-                <div className="d-flex align-items-center gap-2.5 mb-3 pb-2 border-bottom">
-                  <div className="edusync-icon-tile" style={{ background: '#dcfce7', color: '#16a34a' }}>
-                    <i className="bi bi-calendar2-check-fill"></i>
+            {/* Tarjeta 4: Weight (Verde Esmeralda) */}
+            <div className="col-12 col-md-6">
+              <div 
+                className="frosted-glass-card frosted-metric-card cursor-pointer"
+                onClick={() => navigate('/categoria/Seguridad%20y%20Accesos/Dispositivos%20y%20Sesiones')}
+              >
+                <div className="position-relative z-1">
+                  
+                  {/* Encabezado: Icono + Título + Badge Stable */}
+                  <div className="d-flex align-items-center justify-content-between mb-3">
+                    <div className="d-flex align-items-center gap-2.5">
+                      <div className="frosted-icon-circle" style={{ backgroundColor: '#ecfdf5', color: '#10b981' }}>
+                        <span>⚖️</span>
+                      </div>
+                      <span className="fw-bold text-dark" style={{ fontSize: '1.05rem' }}>Weight</span>
+                    </div>
+
+                    <div className="frosted-status-pill frosted-status-pill-green">
+                      <i className="bi bi-graph-up"></i>
+                      <span>Stable</span>
+                    </div>
                   </div>
-                  <div>
-                    <h5 className="fw-bolder mb-0 text-dark" style={{ fontSize: '0.98rem' }}>Asistencia y Horarios</h5>
-                    <span className="extra-small text-muted" style={{ fontSize: '0.7rem' }}>Concurrencia Diaria</span>
+
+                  {/* Fila Central: Gran Número + Spline Line Chart */}
+                  <div className="d-flex align-items-center justify-content-between mt-2">
+                    <div>
+                      <div className="frosted-big-number">92</div>
+                      <div className="frosted-unit-text">kg</div>
+                    </div>
+
+                    {/* Mini Gráfico de Línea Curva Spline con Punto Brillante */}
+                    <div style={{ width: '140px', height: '65px' }}>
+                      <svg viewBox="0 0 140 65" className="w-100 h-100" style={{ overflow: 'visible' }}>
+                        <defs>
+                          <linearGradient id="greenLineGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stopColor="rgba(16, 185, 129, 0.25)" />
+                            <stop offset="100%" stopColor="rgba(16, 185, 129, 0.0)" />
+                          </linearGradient>
+                        </defs>
+
+                        {/* Área suave bajo la curva */}
+                        <path 
+                          d="M 5,55 C 25,52 38,42 55,46 C 72,50 85,28 100,30 C 115,32 122,18 132,10 L 132,65 L 5,65 Z" 
+                          fill="url(#greenLineGlow)" 
+                        />
+
+                        {/* Curva Spline Verde Esmeralda */}
+                        <path 
+                          d="M 5,55 C 25,52 38,42 55,46 C 72,50 85,28 100,30 C 115,32 122,18 132,10" 
+                          fill="none" 
+                          stroke="#10b981" 
+                          strokeWidth="3.2" 
+                          strokeLinecap="round" 
+                        />
+
+                        {/* Punto Terminal Brillante */}
+                        <circle cx="132" cy="10" r="4.5" fill="#22c55e" stroke="#ffffff" strokeWidth="2" filter="drop-shadow(0 2px 6px rgba(34, 197, 94, 0.6))" />
+                      </svg>
+                    </div>
                   </div>
+
                 </div>
 
-                <div className="d-flex flex-column gap-1 flex-grow-1">
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Diaria/Reporte%20de%20Gestión%20Diaria')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-check2-circle text-success"></i>
-                    <span>Pase de Lista Diario</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Diaria/Aprobación%20de%20Gestión%20Diaria')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-file-check text-info"></i>
-                    <span>Aprobación de Gestión</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Diaria/Reporte%20de%20Gestión%20Diaria')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-clock-history text-primary"></i>
-                    <span>Novedades y Turnos</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Académica/Calendario%20Escolar')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-calendar3 text-dark"></i>
-                    <span>Cronograma Escolar</span>
-                  </div>
-                </div>
+                {/* Onda Verde Suave en la base */}
+                <svg className="frosted-wave-bg" viewBox="0 0 400 60" preserveAspectRatio="none">
+                  <path d="M0,30 C120,55 260,10 400,45 L400,60 L0,60 Z" fill="rgba(16, 185, 129, 0.08)" />
+                </svg>
               </div>
             </div>
 
-            {/* 5. Fees & Finance (Personal y Nómina) */}
-            <div className="col-12 col-md-6 col-xl-3">
-              <div className="edusync-module-card">
-                <div className="d-flex align-items-center gap-2.5 mb-3 pb-2 border-bottom">
-                  <div className="edusync-icon-tile" style={{ background: '#e0f2fe', color: '#0369a1' }}>
-                    <i className="bi bi-wallet2"></i>
-                  </div>
-                  <div>
-                    <h5 className="fw-bolder mb-0 text-dark" style={{ fontSize: '0.98rem' }}>Personal y Nómina</h5>
-                    <span className="extra-small text-muted" style={{ fontSize: '0.7rem' }}>Planta y Cargos</span>
-                  </div>
-                </div>
-
-                <div className="d-flex flex-column gap-1 flex-grow-1">
-                  <div 
-                    onClick={() => navigate('/categoria/Personal%20y%20Nómina/Personal%20Activo')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-person-workspace text-primary"></i>
-                    <span>Planta Docente Activa</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Personal%20y%20Nómina/Cargos%20Institucionales')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-briefcase text-success"></i>
-                    <span>Cargos Institucionales</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Personal%20y%20Nómina/Cadena%20Supervisoria')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-diagram-3-fill text-info"></i>
-                    <span>Cadena Supervisoria</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Personal%20y%20Nómina/Estructura%20Empresa')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-diagram-2 text-dark"></i>
-                    <span>Estructura del Plantel</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* 6. Family Engagement (Familia y Comunidad) */}
-            <div className="col-12 col-md-6 col-xl-3">
-              <div className="edusync-module-card">
-                <div className="d-flex align-items-center gap-2.5 mb-3 pb-2 border-bottom">
-                  <div className="edusync-icon-tile" style={{ background: '#fdf2f8', color: '#db2777' }}>
-                    <i className="bi bi-heart-fill"></i>
-                  </div>
-                  <div>
-                    <h5 className="fw-bolder mb-0 text-dark" style={{ fontSize: '0.98rem' }}>Familia y Comunidad</h5>
-                    <span className="extra-small text-muted" style={{ fontSize: '0.7rem' }}>Avisos y Consultas</span>
-                  </div>
-                </div>
-
-                <div className="d-flex flex-column gap-1 flex-grow-1">
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Estudiantil/Actualización%20de%20Datos')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-person-heart text-danger"></i>
-                    <span>Portal Representante</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Diseños/Encuesta')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-chat-left-dots-fill text-pink" style={{ color: '#ec4899' }}></i>
-                    <span>Radar de Avisos ({encuestasPendientes.length})</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Diseños/Encuesta')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-ui-checks text-purple" style={{ color: '#8b5cf6' }}></i>
-                    <span>Consultas y Encuestas</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Académica/PEIC')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-people-fill text-info"></i>
-                    <span>Consejo Educativo</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* 7. Campus Operations (Operaciones y Transporte) */}
-            <div className="col-12 col-md-6 col-xl-3">
-              <div className="edusync-module-card">
-                <div className="d-flex align-items-center gap-2.5 mb-3 pb-2 border-bottom">
-                  <div className="edusync-icon-tile" style={{ background: '#e0f2fe', color: '#0284c7' }}>
-                    <i className="bi bi-buildings-fill"></i>
-                  </div>
-                  <div>
-                    <h5 className="fw-bolder mb-0 text-dark" style={{ fontSize: '0.98rem' }}>Operaciones y Campus</h5>
-                    <span className="extra-small text-muted" style={{ fontSize: '0.7rem' }}>Transporte y Rutas</span>
-                  </div>
-                </div>
-
-                <div className="d-flex flex-column gap-1 flex-grow-1">
-                  <div 
-                    onClick={() => navigate('/categoria/Servicios%20y%20Bienestar/Transporte%20Escolar')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-bus-front-fill text-primary"></i>
-                    <span>Transporte y Flota</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Servicios%20y%20Bienestar/Transporte%20Escolar')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-geo-alt-fill text-danger"></i>
-                    <span>Rutas y Rutogramas</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Servicios%20y%20Bienestar/Transporte%20Escolar')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-cup-hot-fill text-warning"></i>
-                    <span>Comedor Escolar (SAE)</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Gestión%20Estudiantil/Actualización%20de%20Datos')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-heart-pulse-fill text-success"></i>
-                    <span>Ficha Médica y Salud</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* 8. Insights & Wellbeing (Seguridad y Telemetría) */}
-            <div className="col-12 col-md-6 col-xl-3">
-              <div className="edusync-module-card">
-                <div className="d-flex align-items-center gap-2.5 mb-3 pb-2 border-bottom">
-                  <div className="edusync-icon-tile" style={{ background: '#e0e7ff', color: '#4338ca' }}>
-                    <i className="bi bi-shield-shaded"></i>
-                  </div>
-                  <div>
-                    <h5 className="fw-bolder mb-0 text-dark" style={{ fontSize: '0.98rem' }}>Seguridad y Control</h5>
-                    <span className="extra-small text-muted" style={{ fontSize: '0.7rem' }}>Auditoría y Roles</span>
-                  </div>
-                </div>
-
-                <div className="d-flex flex-column gap-1 flex-grow-1">
-                  <div 
-                    onClick={() => navigate('/categoria/Seguridad%20y%20Accesos/Dispositivos%20y%20Sesiones')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-shield-lock-fill text-primary"></i>
-                    <span>Sesiones y Dispositivos</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Seguridad%20y%20Accesos/Roles%20y%20Privilegios')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-key-fill text-warning"></i>
-                    <span>Roles y Permisos</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Seguridad%20y%20Accesos/Auditoría%20del%20Sistema')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-journal-text text-info"></i>
-                    <span>Bitácora de Auditoría</span>
-                  </div>
-                  <div 
-                    onClick={() => navigate('/categoria/Seguridad%20y%20Accesos/Configuración%20del%20Sistema')}
-                    className="edusync-item-link"
-                  >
-                    <i className="bi bi-database-fill-check text-success"></i>
-                    <span>Telemetría PostgreSQL</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-          {/* Cintillo de Capacidades Destacadas (Stand-out Features) */}
-          <div className="edusync-standout-strip">
-            <span className="extra-small fw-bold text-uppercase text-secondary me-2" style={{ fontSize: '0.72rem', letterSpacing: '0.6px' }}>
-              Capacidades Destacadas:
-            </span>
-            
-            <div className="d-flex align-items-center gap-2 flex-wrap flex-grow-1">
-              <span className="badge bg-white text-dark border px-2.5 py-1.5 rounded-pill shadow-xs extra-small d-inline-flex align-items-center gap-1.5">
-                <i className="bi bi-cpu-fill text-primary"></i>
-                <strong className="text-primary">Cerebro SIGAE IA</strong>
-              </span>
-
-              <span className="badge bg-white text-dark border px-2.5 py-1.5 rounded-pill shadow-xs extra-small d-inline-flex align-items-center gap-1.5">
-                <i className="bi bi-cloud-slash-fill text-info"></i>
-                <span>PWA Offline 100%</span>
-              </span>
-
-              <span className="badge bg-white text-dark border px-2.5 py-1.5 rounded-pill shadow-xs extra-small d-inline-flex align-items-center gap-1.5">
-                <i className="bi bi-qr-code text-success"></i>
-                <span>Carnets con QR Seguro</span>
-              </span>
-
-              <span className="badge bg-white text-dark border px-2.5 py-1.5 rounded-pill shadow-xs extra-small d-inline-flex align-items-center gap-1.5">
-                <i className="bi bi-bus-front-fill text-warning"></i>
-                <span>Rutas en Tiempo Real</span>
-              </span>
-
-              <span className="badge bg-white text-dark border px-2.5 py-1.5 rounded-pill shadow-xs extra-small d-inline-flex align-items-center gap-1.5">
-                <i className="bi bi-shield-fill-check text-dark"></i>
-                <span>Cifrado SHA-256</span>
-              </span>
-
-              <span className="badge bg-white text-dark border px-2.5 py-1.5 rounded-pill shadow-xs extra-small d-inline-flex align-items-center gap-1.5">
-                <i className="bi bi-lightning-charge-fill text-warning"></i>
-                <span>Interfaz Ultrarrápida 2026</span>
-              </span>
-            </div>
           </div>
 
         </div>
-
-        {/* 2.3 BANNER INFERIOR DE ACCIÓN / SISTEMA SIGAE v1.3 */}
-        <div 
-          className="rounded-4 p-3.5 mb-4 text-white d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 shadow"
-          style={{
-            background: 'linear-gradient(90deg, #01579b 0%, #0288d1 50%, #00bcd4 100%)',
-            borderRadius: '24px'
-          }}
-        >
-          <div className="d-flex align-items-center gap-3">
-            <div className="rounded-circle bg-white bg-opacity-20 p-2 d-flex align-items-center justify-content-center" style={{ width: '48px', height: '48px' }}>
-              <i className="bi bi-shield-check fs-4 text-white"></i>
-            </div>
-            <div>
-              <h5 className="fw-bolder mb-0 text-white">SIGAE v1.3 • Plataforma Integral PDVSA</h5>
-              <div className="text-white-50 extra-small">Operatividad completa en los planteles UE Santa Bárbara y UE Libertador Bolívar</div>
-            </div>
-          </div>
-
-          <button
-            onClick={() => navigate('/categoria/Descargas%20e%20Instalación/Instalación%20y%20PWA')}
-            className="btn btn-white text-dark rounded-pill px-4 py-2 fw-bold shadow-xs hover-efecto d-flex align-items-center gap-2 text-nowrap"
-            style={{ backgroundColor: '#ffffff', color: '#01579b' }}
-          >
-            <i className="bi bi-download text-primary"></i>
-            <span>Instalar PWA / Acceso Directo</span>
-            <i className="bi bi-arrow-right"></i>
-          </button>
-        </div>
-
       </div>
 
       {/* ── 4. AVISOS INSTITUCIONALES & CONSULTAS ── */}

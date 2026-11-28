@@ -1,0 +1,134 @@
+/* ==========================================================================
+   SIGAE FROSTED GLASSMORPHISM UI (LITERAL DRIBBBLE / FIGMA LUXURY DESIGN)
+   ========================================================================== */
+
+/* Fondo general de la vista con gradientes ambientales suaves pastel */
+.vista-frosted-ambient {
+    min-height: 100vh;
+    background: radial-gradient(circle at 10% 15%, rgba(187, 247, 208, 0.35) 0%, transparent 40%),
+                radial-gradient(circle at 85% 20%, rgba(186, 230, 253, 0.45) 0%, transparent 45%),
+                radial-gradient(circle at 15% 85%, rgba(254, 215, 170, 0.30) 0%, transparent 45%),
+                radial-gradient(circle at 80% 80%, rgba(221, 214, 254, 0.35) 0%, transparent 45%),
+                #f8fafc;
+    background-attachment: fixed;
+    padding: 1.5rem 0.5rem;
+}
+
+/* Tarjeta de Vidrio Esmerilado Luminoso (Frosted Glass Card) */
+.frosted-glass-card {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(28px) saturate(180%);
+    -webkit-backdrop-filter: blur(28px) saturate(180%);
+    border-radius: 32px;
+    border: 1.5px solid rgba(255, 255, 255, 0.95);
+    box-shadow: 0 20px 48px -12px rgba(100, 149, 237, 0.10),
+                0 4px 12px rgba(0, 0, 0, 0.02),
+                inset 0 1.5px 2px 0 rgba(255, 255, 255, 1);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.frosted-glass-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 26px 56px -12px rgba(100, 149, 237, 0.16),
+                0 6px 16px rgba(0, 0, 0, 0.03),
+                inset 0 1.5px 2px 0 rgba(255, 255, 255, 1);
+}
+
+/* Tarjeta Hero Grande (Arriba) */
+.frosted-hero-card {
+    border-radius: 38px;
+    padding: 2.2rem 2.5rem;
+    margin-bottom: 1.75rem;
+}
+
+/* Tarjetas Secundarias (2x2) */
+.frosted-metric-card {
+    border-radius: 28px;
+    padding: 1.6rem 1.8rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Ola de Acuarela Translúcida en la parte inferior de las tarjetas */
+.frosted-wave-bg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.65;
+}
+
+/* Iconos Circulares Suaves con Brillo */
+.frosted-icon-circle {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+/* Badges Píldora de Estado */
+.frosted-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    border: 1px solid transparent;
+}
+
+.frosted-status-pill-green {
+    background: #ecfdf5;
+    color: #059669;
+    border-color: #a7f3d0;
+}
+
+.frosted-status-pill-orange {
+    background: #fff7ed;
+    color: #ea580c;
+    border-color: #fed7aa;
+}
+
+.frosted-status-pill-cyan {
+    background: #f0fdfa;
+    color: #0284c7;
+    border-color: #bae6fd;
+}
+
+.frosted-status-pill-purple {
+    background: #faf5ff;
+    color: #7c3aed;
+    border-color: #e9d5ff;
+}
+
+/* Grandes Números Tipográficos */
+.frosted-big-number {
+    font-size: clamp(2rem, 3.8vw, 2.6rem);
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    color: #0f172a;
+    line-height: 1;
+    margin-bottom: 4px;
+}
+
+.frosted-unit-text {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: #64748b;
+    letter-spacing: 0.1px;
+}
