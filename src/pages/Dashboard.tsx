@@ -27,6 +27,7 @@ import {
 } from '../components/graficos';
 import { CarruselGestionDiaria } from '../components/CarruselGestionDiaria';
 import { EstadisticasNivelesEducativos } from '../components/EstadisticasNivelesEducativos';
+import { OrbitalModuleDial } from '../components/OrbitalModuleDial';
 import { obtenerSesionesUsuario } from '../utils/activeSessionsHelper';
 import '../portal_sap.css';
 import '../frosted_ui.css';
@@ -1330,6 +1331,9 @@ export const Dashboard = () => {
           </div>
         )}
       </div>
+
+      {/* ── 1.8 CENTRO DE MANDO ORBITAL 3D (MÓDULOS GIRANDO ALREDEDOR DEL ESTUDIANTE) ── */}
+      <OrbitalModuleDial />
 
       {/* ── 2. SECCIÓN FROSTED GLASS UI EXACTA (LITERAL DRIBBBLE / FIGMA) ── */}
       <div className="vista-frosted-ambient mb-4 animate__animated animate__fadeIn">
